@@ -43,9 +43,9 @@ As a minimum configuration for your SDK, we recommend you install the following:
 * Finish
 * You will see 4 projects are imported <br>
   _1. Android: AndroidLauncher where you lunch the game on android emulator_<br>
-  _2. core: store all the source code._<br>
-  _3. desktop: DesktopLauncher where you lunch the game on windows os. _<br>
-  _4. tests: code for unit test._<br>
+  _2. core: store all the source code_<br>
+  _3. desktop: DesktopLauncher where you lunch the game on windows os_ <br>
+  _4. tests: code for unit test_<br>
 
 ## Launch DesktopLauncher 
 Make sure <b>Run Configuration</b> you already set working directory to be <b>${workspace_loc:android/assets}</b>
