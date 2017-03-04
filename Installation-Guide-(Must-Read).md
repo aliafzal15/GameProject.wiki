@@ -42,12 +42,12 @@ As a minimum configuration for your SDK, we recommend you install the following:
 * Define Project root directory to be GameProject\Gradle-Android-Libgdx. Toggle on "Add project to working sets"
 * Finish
 * You will see 4 projects are imported 
-1. Android: AndroidLauncher where you lunch the game on android emulator
-2. core: store all the source code.
-3. desktop: DesktopLauncher where you lunch the game on windows os. 
-4. tests: code for unit test.
+  _1. Android: AndroidLauncher where you lunch the game on android emulator_
+  _2. core: store all the source code._
+  _3. desktop: DesktopLauncher where you lunch the game on windows os. _
+  _4. tests: code for unit test._
 
 ## Launch DesktopLauncher 
-Make sure <b>Run Configuration<b> you already set working directory to be ${workspace_loc:android/assets}
+Make sure <b>Run Configuration</b> you already set working directory to be ${workspace_loc:android/assets}
 Then you are good to go!! 
 :v:
