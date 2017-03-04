@@ -11,4 +11,4 @@ Welcome to the Dungeons and Dragons Game wiki!
 * Arita (Technical Writer)
 * Jing Sun (QA)
 
-[[Installation Guide| Installation Guide (Must Read)]]
+## [[Installation Guide| Installation Guide (Must Read)]]
