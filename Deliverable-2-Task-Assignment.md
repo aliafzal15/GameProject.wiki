@@ -68,7 +68,7 @@
 	close the inventory view , at w hich point is should disappear.						
 							
 								
-	Programming process						15	
+## 	Programming process						15	
 	Architectural design—short document	including an architectural design diagram.  Short but complete and					
 	clear description of the design, w hich should break dow n the system into cohesive modules. The			3	
 	architectural design should be reflected in the implementation  of w ell-separated modules	and/or folders.			
