@@ -1,26 +1,26 @@
-	Functional Requirements					30	
-	Character/map/campaign/item creation/editing					9	
-	User-driven creation/editing  of a validated fighter character follow ing the d20 game rules: level, ability					
+## 	Functional Requirements					30	
+### 	Character/map/campaign/item creation/editing					9	
+<strike>User-driven creation/editing  of a validated fighter character follow ing the d20 game rules: level, ability					
 	scores, ability modifiers, hit points, armor class, attack bonus, damage bonus, multiple	attacks, ow ned items		1	
-	(chosen from the items saved in the items file).						
+	(chosen from the items saved in the items file).	</strike>				
 							
 	Use of predefined fighter types in the creation of a character (see “Predefined Fighter	Types” below ) using			3	
 	the builder pattern.				
 							
 					
-	Item enhancement  mechanism:  w orn items have an effect on the character’s abilities.				1	
+<strike>Item enhancement  mechanism:  w orn items have an effect on the character’s abilities.				1	</strike>	
 						
-	User-driven creation/editing  of a validated map  of user-defined size by placing elements  such as entry/exit					
+<strike>User-driven creation/editing  of a validated map  of user-defined size by placing elements  such as entry/exit					
 	door, w alls, chest (containing items  chosen from the items saved in the items file), and characters (friendly		2	
-	or hostile, chosen from the characters saved in the characters file), saved in a file.						
+	or hostile, chosen from the characters saved in the characters file), saved in a file.			</strike>				
 						
-	User-driven creation/editing  of a validated campaign  that links the entry/exit doors of maps  (chosen from the			1	
-	maps saved in the maps file) as a connected directed graph, saved in a file.				
+<strike>User-driven creation/editing  of a validated campaign  that links the entry/exit doors of maps  (chosen from the			1	
+	maps saved in the maps file) as a connected directed graph, saved in a file.		</strike>			
 							
 				
-	User-driven creation/editing  of validated items (armor, ring, helmet, etc), saved in a file.			1	
+<strike>User-driven creation/editing  of validated items (armor, ring, helmet, etc), saved in a file.			1	</strike>	
 					
-	Play					21	
+### 	Play					21	
 	Playing a game starts w ith the user choosing a character to play w ith (from any of the characters s aved in					
 	the characters file), then choosing a campaign to play on (chosen from any of the campaigns  saved in the		1	
 	campaigns  file).						
