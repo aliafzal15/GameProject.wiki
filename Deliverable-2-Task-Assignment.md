@@ -5,7 +5,7 @@
 * <strike>Use of predefined fighter types in the creation of a character (see “Predefined Fighter	Types” below ) using	the builder pattern.		</strike>		
 							
 					
-* <strike>Item enhancement  mechanism:  w orn items have an effect on the character’s abilities.1</strike>	
+* <strike>Item enhancement  mechanism:  worn items have an effect on the character’s abilities.1</strike>	
 						
 * <strike>User-driven creation/editing  of a validated map  of user-defined size by placing elements  such as entry/exit door, walls, chest (containing items  chosen from the items saved in the items file), and characters (friendly	or hostile, chosen from the characters saved in the characters file), saved in a file. </strike>				
 						
@@ -52,10 +52,11 @@
 						
 * Unit testing framework—at least 25 relevant test cases testing the most important aspects of the code.		Must include tests for: <br>
 1. wearing items should correctly influence the character’s abilities; <br>
-2. map	validation; <br>
-3. character cannot w ear more than one item of each kind,<br>
+2. map validation; <br>
+3. character cannot wear more than one item of each kind,<br>
 4. character movement on a map,<br>
 5. map loading, <br>
-6. looting a chest. There should be a 1-1 relationship between a test class and a tested class. All tests should be runnable using a unique test suite.			<br>			
+6. looting a chest. <br>	
+There should be a 1-1 relationship between a test class and a tested class. All tests should be runnable using a unique test suite.			<br>			
 						
 * Coding standards —documented description of coding standard used. Consistent and proper use of code layout, naming conventions and comments, absence of “commented  out” code.				
