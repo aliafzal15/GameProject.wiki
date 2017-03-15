@@ -1,8 +1,8 @@
 ## 	Functional Requirements					30	
 ### 	Character/map/campaign/item creation/editing					9	
-* <strike>User-driven creation/editing  of a validated fighter character follow ing the d20 game rules: level, ability	scores, ability modifiers, hit points, armor class, attack bonus, damage bonus, multiple attacks, owned items	1 (chosen from the items saved in the items file).	</strike>				
+* <strike>User-driven creation/editing  of a validated fighter character following the d20 game rules: level, ability	scores, ability modifiers, hit points, armor class, attack bonus, damage bonus, multiple attacks, owned items	1 (chosen from the items saved in the items file).	</strike>				
 							
-* <strike>Use of predefined fighter types in the creation of a character (see “Predefined Fighter	Types” below ) using	the builder pattern.		</strike>		
+* <strike>Use of predefined fighter types in the creation of a character (see “Predefined Fighter	Types” below ) using	the builder pattern.	🍎 <b>Chao </b> 🍎  </strike>		
 							
 					
 * <strike>Item enhancement  mechanism:  worn items have an effect on the character’s abilities.1</strike>	
@@ -15,22 +15,22 @@
 * <strike>User-driven creation/editing  of validated items (armor, ring, helmet, etc), saved in a file.	</strike>	
 					
 ### 	Play					21	
-* <strike>Playing a game starts with the user choosing a character to play with (from any of the characters saved in the characters file), then choosing a campaign to play on (chosen from any of the campaigns  saved in the campaigns file).	</strike>				
+* <strike>Playing a game starts with the user choosing a character to play with (from any of the characters saved in the characters file), then choosing a campaign to play on (chosen from any of the campaigns  saved in the campaigns file).	🍎 <b>Chao </b> 🍎 </strike>				
 						
-* <strike> When a player character enters a new map, the map is adapted to its level. The level of any non-player character (friendly or hostile) on the map is made equal to the level of the player character. Any item on the	map (in chests or owned by non-player characters) is adapter to the level of the player character (e.g. level 1-4, items are +1, level 5-8, items are +2, level 9-12, items  are +3, level 13-16, items are +4, level 17 and up, items are +5).	</strike>
+* When a player character enters a new map, the map is adapted to its level. The level of any non-player character (friendly or hostile) on the map is made equal to the level of the player character. Any item on the	map (in chests or owned by non-player characters) is adapter to the level of the player character (e.g. level 1-4, items are +1, level 5-8, items are +2, level 9-12, items  are +3, level 13-16, items are +4, level 17 and up, items are +5).	🍎 <b>Chao </b> 🍎 
 				
-* <strike> The first map in the campaign  is displayed, with the character on the entry point of the map.	</strike>
+* <strike> The first map in the campaign  is displayed, with the character on the entry point of the map.	🍎 <b>Chao </b> 🍎 </strike>
 					
-* <strike> The player character can move on the map.	</strike>
+* <strike> The player character can move on the map.	🍎 <b>Chao </b> 🍎 </strike>
 						
-* <strike> The player character can interact with a chest on the map, which should loot the chest, i.e. the items in the chest are put in the character’s backpack	</strike>			
+* <strike> The player character can interact with a chest on the map, which should loot the chest, i.e. the items in the chest are put in the character’s backpack	🍎 <b>Chao </b> 🍎 </strike>			
 							
 						
 *  The player character can interact with a friendly non-player character, it allow s the user to exchange items	with the non-player character. For each item you give, you receive a random item from the non-player character’s inventory.		🍎 <b>Chao </b> 🍎 
 						
-*  The player can interact with a hostile non-player character on the map. For each such interaction, an attack	is done on the non-player character, eventually resulting in the death of the non-player character.	🍎 <b>Chao </b> 🍎 
+*  The player can interact with a hostile non-player character on the map. For each such interaction, an attack	is done on the non-player character, eventually resulting in the death of the non-player character.	
 					
-*  The player character can interact with a dead non-player character on the map which should loot the non-player character, i.e. the items in the inventory (worn and backpack) of the non-player character are put in the character’s backpack.	🍎 <b>Chao </b> 🍎 
+*  The player character can interact with a dead non-player character on the map which should loot the non-player character, i.e. the items in the inventory (worn and backpack) of the non-player character are put in the character’s backpack.	
 						
 *  The player character can interact with the exit door on a map. If the objective of the map is fulfilled, the door is used and the character is moved to the next map on the campaign.🍎 <b>Chao </b> 🍎 
 					
