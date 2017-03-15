@@ -26,19 +26,19 @@
 * <strike> The player character can interact with a chest on the map, which should loot the chest, i.e. the items in the chest are put in the character’s backpack	</strike>			
 							
 						
-*  The player character can interact with a friendly non-player character, it allow s the user to exchange items	with the non-player character. For each item you give, you receive a random item from the non-player character’s inventory.						
+*  The player character can interact with a friendly non-player character, it allow s the user to exchange items	with the non-player character. For each item you give, you receive a random item from the non-player character’s inventory.		🍎 <b>Chao </b> 🍎 
 						
-*  The player can interact with a hostile non-player character on the map. For each such interaction, an attack	is done on the non-player character, eventually resulting in the death of the non-player character.			
+*  The player can interact with a hostile non-player character on the map. For each such interaction, an attack	is done on the non-player character, eventually resulting in the death of the non-player character.	🍎 <b>Chao </b> 🍎 
 					
-*  The player character can interact with a dead non-player character on the map w hich should loot the non-player character, i.e. the items in the inventory (worn and backpack) of the non-player character are put in the character’s backpack.					
+*  The player character can interact with a dead non-player character on the map which should loot the non-player character, i.e. the items in the inventory (worn and backpack) of the non-player character are put in the character’s backpack.	🍎 <b>Chao </b> 🍎 
 						
-*  The player character can interact with the exit door on a map. If the objective of the map is fulfilled, the door is used and the character is moved to the next map on the campaign.						
+*  The player character can interact with the exit door on a map. If the objective of the map is fulfilled, the door is used and the character is moved to the next map on the campaign.🍎 <b>Chao </b> 🍎 
 					
-*  The player character goes up a level when exiting a map.	
+*  The player character goes up a level when exiting a map.	🍎 <b>Chao </b> 🍎 
 						
-*  The campaign ends when the player character exits the last map in the campaign, at which point the main game options are shown again.						
+*  The campaign ends when the player character exits the last map in the campaign, at which point the main game options are shown again.	🍎 <b>Chao </b> 🍎 
 							
-*  Character view implemented  using the observer pattern: At any point during the game,the user can select any character on the map (either the player character or any non-player character) to trigger a character observer that show s the characteristics of this character, i.e. the character’s ability scores.					
+*  Character view implemented using the observer pattern: At any point during the game,the user can select any character on the map (either the player character or any non-player character) to trigger a character observer that show s the characteristics of this character, i.e. the character’s ability scores.					
 							
 *  Inventory view implemented  using the observer pattern: At any point during the game, the user can trigger a	view of the inventory of the currently selected character (see character view above). The Inventory view allow s the user to view the character’s worn items slots (one of each: armor, ring, helmet, boots, belt,sword,	shield) and backpack. If the selected character is the player character, the inventory allow s the user to equip or unequip items, i.e. move items  between worn item slots and the backpack. This view should be separate from the character view and should be only be show n on demand. The user should be given the option to close the inventory view , at which point is should disappear.						
 							
