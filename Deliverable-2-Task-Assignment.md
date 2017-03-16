@@ -32,11 +32,11 @@
 					
 *  The player character can interact with a dead non-player character on the map which should loot the non-player character, i.e. the items in the inventory (worn and backpack) of the non-player character are put in the character’s backpack.	
 						
-*  The player character can interact with the exit door on a map. If the objective of the map is fulfilled, the door is used and the character is moved to the next map on the campaign.🍎 <b>Chao </b> 🍎 
+*  <strike> The player character can interact with the exit door on a map.</strike>  If the objective of the map is fulfilled, the door is used and <strike> the character is moved to the next map on the campaign.</strike> 🍎 <b>Chao </b> 🍎 
 					
-*  The player character goes up a level when exiting a map.	🍎 <b>Chao </b> 🍎 
+*  <strike> The player character goes up a level when exiting a map.</strike> 	🍎 <b>Chao </b> 🍎 
 						
-*  The campaign ends when the player character exits the last map in the campaign, at which point the main game options are shown again.	🍎 <b>Chao </b> 🍎 
+* <strike> The campaign ends when the player character exits the last map in the campaign, at which point the main game options are shown again.</strike>	🍎 <b>Chao </b> 🍎 
 							
 *  Character view implemented using the observer pattern: At any point during the game,the user can select any character on the map (either the player character or any non-player character) to trigger a character observer that show s the characteristics of this character, i.e. the character’s ability scores.					
 							
