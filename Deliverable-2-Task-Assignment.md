@@ -17,7 +17,7 @@
 ### 	Play					21	
 * <strike>Playing a game starts with the user choosing a character to play with (from any of the characters saved in the characters file), then choosing a campaign to play on (chosen from any of the campaigns  saved in the campaigns file).	🍎 <b>Chao </b> 🍎 </strike>				
 						
-* When a player character enters a new map, the map is adapted to its level. The level of any non-player character (friendly or hostile) on the map is made equal to the level of the player character. Any item on the	map (in chests or owned by non-player characters) is adapter to the level of the player character (e.g. level 1-4, items are +1, level 5-8, items are +2, level 9-12, items  are +3, level 13-16, items are +4, level 17 and up, items are +5).	🍎 <b>Chao </b> 🍎 
+* <strike> When a player character enters a new map, the map is adapted to its level. The level of any non-player character (friendly or hostile) on the map is made equal to the level of the player character. Any item on the	map (in chests or owned by non-player characters) is adapter to the level of the player character (e.g. level 1-4, items are +1, level 5-8, items are +2, level 9-12, items  are +3, level 13-16, items are +4, level 17 and up, items are +5).</strike> 	🍎 <b>Chao </b> 🍎 
 				
 * <strike> The first map in the campaign  is displayed, with the character on the entry point of the map.	🍎 <b>Chao </b> 🍎 </strike>
 					
