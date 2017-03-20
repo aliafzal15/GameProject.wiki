@@ -2,7 +2,7 @@
 ### 	Character/map/campaign/item creation/editing					9	
 * <strike>User-driven creation/editing  of a validated fighter character following the d20 game rules: level, ability	scores, ability modifiers, hit points, armor class, attack bonus, damage bonus, multiple attacks, owned items	1 (chosen from the items saved in the items file).	</strike>				
 							
-* <strike>Use of predefined fighter types in the creation of a character (see “Predefined Fighter	Types” below ) using	the builder pattern.	🍎 <b>Chao </b>  </strike>		
+* <strike>Use of predefined fighter types in the creation of a character (see “Predefined Fighter	Types” below ) using	the builder pattern.	 </strike>	🍎 <b>Chao </b> 	
 							
 					
 * <strike>Item enhancement  mechanism:  worn items have an effect on the character’s abilities.1</strike>	
@@ -15,7 +15,7 @@
 * <strike>User-driven creation/editing  of validated items (armor, ring, helmet, etc), saved in a file.	</strike>	
 					
 ### 	Play					21	
-* <strike>Playing a game starts with the user choosing a character to play with (from any of the characters saved in the characters file), then choosing a campaign to play on (chosen from any of the campaigns  saved in the campaigns file).	🍎 <b>Chao </b> </strike>				
+* <strike>Playing a game starts with the user choosing a character to play with (from any of the characters saved in the characters file), then choosing a campaign to play on (chosen from any of the campaigns  saved in the campaigns file).</strike>	🍎 <b>Chao </b> 			
 						
 * <strike> When a player character enters a new map, the map is adapted to its level. The level of any non-player character (friendly or hostile) on the map is made equal to the level of the player character. Any item on the	map (in chests or owned by non-player characters) is adapter to the level of the player character (e.g. level 1-4, items are +1, level 5-8, items are +2, level 9-12, items  are +3, level 13-16, items are +4, level 17 and up, items are +5).</strike> 	🍎 <b>Chao </b> 
 				
@@ -32,11 +32,11 @@
 					
 * <strike>  The player character can interact with a dead non-player character on the map which should loot the non-player character, i.e. the items in the inventory (worn and backpack) of the non-player character are put in the character’s backpack.	</strike> 🍎 <b>Chao </b> 
 						
-*  <strike> The player character can interact with the exit door on a map.</strike>  If the objective of the map is fulfilled, the door is used and <strike> the character is moved to the next map on the campaign.</strike> 🍎 <b>Chao </b> 🍎 
+*  <strike> The player character can interact with the exit door on a map.</strike>  If the objective of the map is fulfilled, the door is used and <strike> the character is moved to the next map on the campaign.</strike> 🍎 <b>Chao </b> 
 					
-*  <strike> The player character goes up a level when exiting a map.</strike> 	🍎 <b>Chao </b> 🍎 
+*  <strike> The player character goes up a level when exiting a map.</strike> 	🍎 <b>Chao </b> 
 						
-* <strike> The campaign ends when the player character exits the last map in the campaign, at which point the main game options are shown again.</strike>	🍎 <b>Chao </b> 🍎 
+* <strike> The campaign ends when the player character exits the last map in the campaign, at which point the main game options are shown again.</strike>	🍎 <b>Chao </b> 
 							
 *  Character view implemented using the observer pattern: At any point during the game,the user can select any character on the map (either the player character or any non-player character) to trigger a character observer that show s the characteristics of this character, i.e. the character’s ability scores.					
 							
