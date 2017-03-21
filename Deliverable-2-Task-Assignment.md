@@ -38,7 +38,7 @@
 						
 * <strike> The campaign ends when the player character exits the last map in the campaign, at which point the main game options are shown again.</strike>	🍎 <b>Chao </b> 
 							
-*  Character view implemented using the observer pattern: At any point during the game,the user can select any character on the map (either the player character or any non-player character) to trigger a character observer that show s the characteristics of this character, i.e. the character’s ability scores.					
+*  <strike> Character view implemented using the observer pattern: At any point during the game,the user can select any character on the map (either the player character or any non-player character) to trigger a character observer that shows the characteristics of this character, i.e. the character’s ability scores.	</strike>	🍎 <b>Chao </b> 				
 							
 *  Inventory view implemented  using the observer pattern: At any point during the game, the user can trigger a	view of the inventory of the currently selected character (see character view above). The Inventory view allow s the user to view the character’s worn items slots (one of each: armor, ring, helmet, boots, belt,sword,	shield) and backpack. If the selected character is the player character, the inventory allow s the user to equip or unequip items, i.e. move items  between worn item slots and the backpack. This view should be separate from the character view and should be only be show n on demand. The user should be given the option to close the inventory view , at which point is should disappear.						
 							
