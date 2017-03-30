@@ -4,7 +4,7 @@
 				
 	
 ### 	Play					21	
-*The game is implemented using a turn-based mechanism. When the player characters enters a map, all characters (player and NPCs) are registered in a list using a d20 initiative roll to determine their order of play during a round.Each round, each character (player or NPC) is given a turn, during which it can (1) move 3 squares (2) attack once (3) interact with other adjacent game elements 🍎 <b>Chao </b> 			
+* The game is implemented using a turn-based mechanism. When the player characters enters a map, all characters (player and NPCs) are registered in a list using a d20 initiative roll to determine their order of play during a round.Each round, each character (player or NPC) is given a turn, during which it can (1) move 3 squares (2) attack once (3) interact with other adjacent game elements 🍎 <b>Chao </b> 			
 
 * The player can interact with a hostile non-player character on the map. For each such interaction, an attack is done on the non-player character using the d20 combat rules, eventually resulting in the death of a character.    🍎 <b>Chao </b> 	 
 						
