@@ -13,3 +13,4 @@ Welcome to the Dungeons and Dragons Game wiki!
 
 ## [[Installation Guide| Installation Guide (Must Read)]]
 ## [[Deliverable 2 Task Assignment| Deliverable 2 Task Assignment]]
+## [[Deliverable 3 Task Assignment| Deliverable 3 Task Assignment]]
