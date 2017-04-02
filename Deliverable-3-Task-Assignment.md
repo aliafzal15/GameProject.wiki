@@ -12,7 +12,7 @@
 				
 * Save a game in progress to a file. Load a saved game and resume play in the same state it was before the save 🍇 <b>Ali</b> 
 					
-* Logging window clearly showing that the d20 rules are followed during game play, including dice rolls, and all applicable values and modifiers used in the calculations 🍎 <b>Chao </b> 
+* <strike>Logging window clearly showing that the d20 rules are followed during game play</strike>, including dice rolls, and all applicable values and <strike>modifiers used in the calculations</strike> 🍎 <b>Chao </b> 
 						
 *  Strategy pattern for character turn 🍎 <b>Chao </b> 
 							
