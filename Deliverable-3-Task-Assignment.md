@@ -1,6 +1,6 @@
 ## 	Functional Requirements					30	
 ### 	Character/map/campaign/item creation/editing					7
-* Weapon enchantments implemented as a decorator pattern (see description below) 			🍐 <b>Arad</b> 	
+* Weapon enchantments implemented as a decorator pattern (see description below) 			🍐 <b>Arad & Ali</b> 	
 				
 	
 ### 	Play					21	
@@ -8,9 +8,9 @@
 
 * The player can interact with a hostile non-player character on the map. For each such interaction, an attack is done on the non-player character using the d20 combat rules, eventually resulting in the death of a character.    🍎 <b>Chao </b> 	 
 						
-* Melee and ranged weapon types used in combat. Attack bonus and damage bonus are correctly calculated according to the weapon type. Ranged weapons can attack within range (not beyond). Melee weapon can only attack in adjacent cells. Cells within range are highlighted during a character’s turn	 🍇 <b>Ali</b> 
+* Melee and ranged weapon types used in combat. Attack bonus and damage bonus are correctly calculated according to the weapon type. Ranged weapons can attack within range (not beyond). Melee weapon can only attack in adjacent cells. Cells within range are highlighted during a character’s turn	 🍎 <b>Chao </b> 	 
 				
-* Save a game in progress to a file. Load a saved game and resume play in the same state it was before the save 🍇 <b>Ali</b> 
+* Save a game in progress to a file. Load a saved game and resume play in the same state it was before the save  🍎 <b>Chao </b> 	
 					
 * <strike>Logging window clearly showing that the d20 rules are followed during game play</strike>, including dice rolls, and all applicable values and <strike>modifiers used in the calculations</strike> 🍎 <b>Chao </b> 
 						
@@ -27,9 +27,9 @@
 * Unit testing framework—at least 25 relevant test cases testing the most important aspects of the code.		Must include tests for: <br>
 (7) the Builder pattern correctly assigns ability scores, 🍎 <b>Chao </b>  <br>
 (8) the weapons’ special effects in combat using the Decorator pattern,  🍐 <b>Arad</b> <br>
-(9) an attack roll is using all the correct attack modifiers, 🍇 <b>Ali</b>  <br>
-(10) an attack hits if the attack roll is greater than the armor class of the target, the damage inflicted is using the right damage modifiers, 🍇 <b>Ali</b>  <br>
-(11) weapons are usable within their effective range, 🍇 <b>Ali</b>  <br>
+(9) an attack roll is using all the correct attack modifiers,🍎 <b>Chao </b> 	
+(10) an attack hits if the attack roll is greater than the armor class of the target, the damage inflicted is using the right damage modifiers, 🍎 <b>Chao </b> 	
+(11) weapons are usable within their effective range, 🍎 <b>Chao </b> 	
 (12) character actions are according to their adopted strategy. 🍎 <b>Chao </b>  <br>
 There should be a 1-1 relationship between a test class and a tested class. All tests should be runnable using a unique test suite.					
 						
